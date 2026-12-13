@@ -5,7 +5,7 @@
   font-family: Arial, sans-serif;
 }
 .header {
-  background-color: rgb(220, 209, 209);
+  background-color: rgb(255, 255, 255);
   color: white;
   position: sticky;
   top: 0;
@@ -25,7 +25,7 @@
 }
 .logo a {
   color: purple;
-  font-size: 30px;
+  font-size: 40px;
   font-weight: 1000;
   text-decoration: none;
 }
@@ -35,6 +35,8 @@
 }
 .users a {
   text-decoration: none;
+  background-color: purple;
+  border-radius: 40px;
   color: white;
   font-size: 15px;
   padding: 10px 10px;
@@ -42,7 +44,9 @@
 .buscador {
   display: flex;
   flex: 1;
+  border-radius: 50px;
   max-width: 600px;
+  box-shadow: 0 5px 5px black;
 }
 .buscador input {
   width: 100%;
@@ -81,4 +85,107 @@ nav ul {
 nav a:hover {
   background-color: rgb(223, 22, 223);
 }
-
+body{
+  background-color:purple;
+  color:white;
+}
+.body{
+  max-width:1200px;
+  margin:0 auto;
+  padding:20px
+}
+.banner{
+  background: linear-gradient(90deg, violet 0%, purple 100%);
+  padding: 50px 40px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.banner a{
+  text-decoration: none;
+  background-color:white;
+  color:rgb(227, 205, 9);
+  border-radius:10px;
+  padding: 5px 10px;
+  font-weight: bold;
+  display: inline-block; 
+}
+.banner a:hover{
+  background-color: grey;
+}
+.oferta{
+  background-color: white;
+  color: red;
+  padding: 5px 10px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius:10px;
+}
+h1{
+  font-size: 30px;
+  margin: 15px 0 10px 0; 
+}
+.apartado_1{
+  font-size:20px;
+  margin-bottom: 15px;
+  color:black;
+}
+.barra_ventajas{
+  display:flex;
+  justify-content: space-around;
+  background-color: white;
+  color: purple;
+  border-radius:10px;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 6px black;
+}
+h2{
+  margin: 20px 0 20px 0;
+  border-left: 5px solid violet;
+  padding-left: 15px;
+}
+.productos{
+  display: grid;
+  grid-template-columns:(4, 1fr);
+  gap: 20px;
+}
+.tarjeta_juego{
+  background-color: violet;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 5px 5px black;
+  transition: transform 0.4s;
+  position:relative;
+}
+.tarjeta_juego:hover{
+  transform:translateY(-6px);
+}
+.plataforma{
+  position:absolute;
+  left:15px;
+  font-size: 25px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius:10px;
+}
+.PS5{
+  background-color: white;
+  color:black;
+}
+.switch{ background-color: red;}
+.XBOX{background-color: green;}
+.tarjeta_juego img{
+  width:100%;
+  max-width: 160px;
+  height: auto;
+  margin: 15px 0;
+}
+.precio{
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+.añadir_carrito:hover{
+  background-color: grey;
+  cursor: pointer;
+}
